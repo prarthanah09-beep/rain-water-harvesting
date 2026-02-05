@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>love calculator</h1>
+    <input id="boy" placeholder="enter your name"><br>
+    <input id="girl" placeholder="enter your lover name"><br>
+    <button onclick="calculatelove()">calculate</button>
+    <p id ="result">the result is 100</p>
+    <script>
+        function calculatelove(){
+        let boyName=document.getElementById("boy").value;
+        let girlName=document.getElementById("girl").value;
+        
+        if(boyName === ""|| girlName === "")   {
+            let lovescore= math.floor(math.random() * 100) + 1;
+            document.getElementById("result").innerText=boyName+ " and "+   girlName+ " have a love score of " + lovescore+"%";
+        
+        }
+    }
+
+        
+        
+    </script>
+    
+</body>
+</html>
